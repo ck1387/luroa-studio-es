@@ -1,0 +1,34 @@
+[
+  {
+    "id": "cafe-editorial-16x9",
+    "uso": "Comercial de producto",
+    "ratio": "16:9",
+    "imagen_gpt26": "Fotografía editorial 4K de una taza cerámica artesanal sobre mesa de roble, luz lateral de mañana atravesando vapor suave, enfoque nítido 50mm.",
+    "video_minimax_h3": "Cámara dolly lenta hacia delante mientras se vierte café filtrado en cámara lenta. Foley: chorro cálido golpeando porcelana y tintineo de cuchara. Ambiente: murmullo suave de cafetería matutina.",
+    "duracion_seg": 8
+  },
+  {
+    "id": "reel-vertical-9x16",
+    "uso": "Reels / TikTok / Shorts",
+    "ratio": "9:16",
+    "imagen_gpt26": "Plano vertical 4K de corredor urbano al amanecer bajo neón húmedo reflejado en asfalto, estética cinematográfica 35mm.",
+    "video_minimax_h3": "Seguimiento lateral estable acompañando las zancadas sobre pavimento mojado. Foley: pisadas rítmicas sobre asfalto húmedo y respiración controlada. Ambiente: brisa matutina y tráfico lejano.",
+    "duracion_seg": 10
+  },
+  {
+    "id": "portada-cuadrada-1x1",
+    "uso": "Portada musical y redes",
+    "ratio": "1:1",
+    "imagen_gpt26": "Ilustración arquitectónica minimalista en 4K de un invernadero de vidrio bañado en luz dorada, detalles botánicos nítidos listos para impresión 300 DPI.",
+    "video_minimax_h3": "Zoom suave hacia el centro mientras las hojas se mecen con la brisa. Foley: crujido leve de hojas y gotas cayendo sobre cristal. Ambiente: viento cálido de jardín.",
+    "duracion_seg": 6
+  },
+  {
+    "id": "extender-escena-21x9",
+    "uso": "Continuidad multi-plano",
+    "ratio": "21:9",
+    "imagen_gpt26": "Fotograma anamórfico 4K de una estación de tren costera al atardecer con reflejos naranjas sobre el mar en calma.",
+    "video_minimax_h3": "Continuar el paneo horizontal hacia la derecha siguiendo el tren costero entrando al andén. Foley: rieles metálicos desacelerando y freno neumático. Ambiente: olas suaves y gaviotas distantes.",
+    "duracion_seg": 12
+  }
+]

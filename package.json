@@ -1,0 +1,15 @@
+{
+  "name": "luroa-studio-es",
+  "version": "1.0.0",
+  "description": "Kit CLI en español para prompts dual-engine (GPT Image 2.6/2.5 + MiniMax H3 con sonido nativo), matriz de impresión 300 DPI y recetas FFmpeg locales.",
+  "type": "module",
+  "main": "src/cli.mjs",
+  "bin": {
+    "luroa-es": "src/cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "license": "MIT",
+  "homepage": "https://luroa.ai/es"
+}
